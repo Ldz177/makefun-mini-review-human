@@ -9,7 +9,7 @@ only, no network.
 
 import os
 
-LINE = "Gives me a task at 1 a.m. marked 'quick', then falls asleep before I finish it. Docked one star for the snoring. 4/5."
+LINE = "Says 'quick task' at 1 a.m., then falls asleep before I finish it. Docked one star for snoring through my best work. 4/5."
 
 
 def main() -> None:
